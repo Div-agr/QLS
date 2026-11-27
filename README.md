@@ -1,18 +1,3 @@
-
-<div align="center">
-
-<samp>
-
-<h2> Modified TLS protocol using BB84 protocol and Bit Masking </h1>
-
-</samp>   
-
----
-| **[[```Paper```]()]** |     
-Proceedings of the 6th International Conference on Advances in Distributed Computing and Machine Learning
-
-</div>     
-
 ---
 
 ## Installation
